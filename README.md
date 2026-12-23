@@ -1,10 +1,10 @@
 # Task 3: User Management System (PHP & MySQL)
 
-**Developer:** Sandeep Kumar  
+**Developer:** Ayush Kumar  
 **College:** Government Engineering College, Siwan  
-**Email:** sandeepk572y@gmail.com  
-**GitHub:** https://github.com/dev-sandeepk/  
-**LinkedIn:** https://www.linkedin.com/in/sandeep-kumar-24673036a/
+**Email:** ayushraj62051@gmail.com  
+**GitHub:** https://github.com/Ayush-kumar-2002/task-05/  
+**LinkedIn:** https://www.linkedin.com/in/ayush62051/
 
 ## Features
 - Normalized 3NF MySQL database (`roles` and `users` tables)
@@ -18,4 +18,4 @@
 2. Start **Apache** and **MySQL** in XAMPP.
 3. Open **phpMyAdmin** and import `database.sql`.
 4. Visit `http://localhost/task-3-user-management/`.
-5. Default Admin Login: `sandeepk572y@gmail.com` / `password123`
+5. Default Admin Login: `ayushraj62051@gmail.com` / `password123`

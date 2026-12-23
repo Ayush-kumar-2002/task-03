@@ -26,12 +26,12 @@ CREATE TABLE IF NOT EXISTS users (
         ON DELETE RESTRICT
 );
 
--- Default Admin Account (Email: sandeepk572y@gmail.com | Password: password123)
+-- Default Admin Account (Email: ayushraj62051@gmail.com | Password: password123)
 INSERT INTO users (role_id, full_name, email, password)
 VALUES (
     1,
-    'Sandeep Kumar',
-    'sandeepk572y@gmail.com',
+    'Ayush Kumar',
+    'ayushraj62051@gmail.com',
     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi'
 )
 ON DUPLICATE KEY UPDATE email = email;

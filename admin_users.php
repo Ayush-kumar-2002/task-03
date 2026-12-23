@@ -199,10 +199,10 @@ $usersResult = mysqli_query(
 
 <footer class="footer-custom py-3 text-center small mt-auto">
   <div class="container">
-    Sandeep Kumar &bull; Government Engineering College, Siwan &bull;
-    <a href="mailto:sandeepk572y@gmail.com">Email</a> &bull;
-    <a href="https://github.com/dev-sandeepk/" target="_blank">GitHub</a> &bull;
-    <a href="https://www.linkedin.com/in/sandeep-kumar-24673036a/" target="_blank">LinkedIn</a>
+    Ayush Kumar &bull; Government Engineering College, Siwan &bull;
+    <a href="mailto:ayushraj62051@gmail.com">Email</a> &bull;
+    <a href="https://github.com/Ayush-kumar-2002/task-05/" target="_blank">GitHub</a> &bull;
+    <a href="https://www.linkedin.com/in/ayush62051/" target="_blank">LinkedIn</a>
   </div>
 </footer>
 </body>

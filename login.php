@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <nav class="navbar navbar-dark navbar-custom">
   <div class="container">
-    <a class="navbar-brand fw-semibold" href="index.php">Sandeep Kumar | UMS</a>
+    <a class="navbar-brand fw-semibold" href="index.php">Ayush Kumar | UMS</a>
     <a href="register.php" class="btn btn-outline-light btn-sm">Register</a>
   </div>
 </nav>
@@ -79,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <form method="POST" novalidate>
           <div class="mb-3">
             <label class="form-label">Email Address</label>
-            <input type="email" name="email" class="form-control" required placeholder="sandeepk572y@gmail.com" />
+            <input type="email" name="email" class="form-control" required placeholder="ayushraj62051@gmail.com" />
           </div>
           <div class="mb-3">
             <label class="form-label">Password</label>
@@ -95,10 +95,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <footer class="footer-custom py-3 text-center small mt-auto">
   <div class="container">
-    Sandeep Kumar &bull; Government Engineering College, Siwan &bull;
-    <a href="mailto:sandeepk572y@gmail.com">Email</a> &bull;
-    <a href="https://github.com/dev-sandeepk/" target="_blank">GitHub</a> &bull;
-    <a href="https://www.linkedin.com/in/sandeep-kumar-24673036a/" target="_blank">LinkedIn</a>
+    Ayush Kumar &bull; Government Engineering College, Siwan &bull;
+    <a href="mailto:ayushraj62051@gmail.com">Email</a> &bull;
+    <a href="https://github.com/Ayush-kumar-2002/task-05/" target="_blank">GitHub</a> &bull;
+    <a href="https://www.linkedin.com/in/ayush62051/" target="_blank">LinkedIn</a>
   </div>
 </footer>
 </body>
